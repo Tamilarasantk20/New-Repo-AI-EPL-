@@ -1,0 +1,9 @@
+{
+  "radius": {
+    "pill":  { "$value": "{radius.xs}" },
+    "card":  { "$value": "{radius.none}" },
+    "thumb": { "$value": "{radius.xs}" },
+    "sheet": { "$value": "{radius.sm}" },
+    "round": { "$value": "{radius.full}" }
+  }
+}

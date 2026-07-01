@@ -1,0 +1,24 @@
+{
+  "color": {
+    "$type": "color",
+    "ink":     { "900": { "$value": "#262626" } },
+    "primary": { "ink": { "$value": "#030213" } },
+    "white":   { "$value": "#ffffff" },
+    "black":   { "$value": "#000000" },
+    "neutral": {
+      "input":  { "$value": "#f3f3f5" },
+      "muted":  { "$value": "#ececf0" },
+      "accent": { "$value": "#e9ebef" },
+      "label":  { "$value": "#717182" },
+      "canvas": { "$value": "#cdcdcd" }
+    },
+    "danger":  { "600": { "$value": "#d4183d" } },
+    "warm":    { "sand": { "$value": "#d4c8b8" }, "clay": { "$value": "#c0b4a4" } },
+    "alpha": {
+      "ink-12":   { "$value": "rgba(38,38,38,0.12)" },
+      "ink-20":   { "$value": "rgba(38,38,38,0.20)" },
+      "black-10": { "$value": "rgba(0,0,0,0.10)" },
+      "black-18": { "$value": "rgba(0,0,0,0.18)" }
+    }
+  }
+}

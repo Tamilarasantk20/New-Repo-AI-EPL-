@@ -1,0 +1,55 @@
+{
+  "$description": "Composite type styles. The build emits each as a CSS utility class of the same name (dots -> dashes): e.g. type.mobile-h5 -> .mobile-h5. Values inferred to match the leading/size hints in the component docs; reconcile against the real kit if one exists.",
+  "type": {
+    "mobile-h4": {
+      "family": "{font.family.sans}", "weight": "{font.weight.bold}",
+      "size": "{font.size.20}", "line": "{font.line.24}", "tracking": "{font.tracking.tight}",
+      "transform": "none"
+    },
+    "mobile-h5": {
+      "family": "{font.family.sans}", "weight": "{font.weight.semibold}",
+      "size": "{font.size.16}", "line": "{font.line.19}", "tracking": "{font.tracking.tight}",
+      "transform": "none"
+    },
+    "mobile-h6-regular": {
+      "family": "{font.family.sans}", "weight": "{font.weight.regular}",
+      "size": "{font.size.13}", "line": "{font.line.16}", "tracking": "0em",
+      "transform": "none"
+    },
+    "mobile-p1-regular": {
+      "family": "{font.family.sans}", "weight": "{font.weight.regular}",
+      "size": "{font.size.12}", "line": "{font.line.16}", "tracking": "0em",
+      "transform": "none"
+    },
+    "other-tags": {
+      "family": "{font.family.sans}", "weight": "{font.weight.semibold}",
+      "size": "{font.size.12}", "line": "{font.line.14}", "tracking": "{font.tracking.widest}",
+      "transform": "uppercase"
+    },
+    "other-tags-small": {
+      "family": "{font.family.sans}", "weight": "{font.weight.semibold}",
+      "size": "{font.size.11}", "line": "{font.line.14}", "tracking": "{font.tracking.wide}",
+      "transform": "uppercase"
+    },
+    "other-button-text": {
+      "family": "{font.family.sans}", "weight": "{font.weight.bold}",
+      "size": "{font.size.16}", "line": "{font.line.20}", "tracking": "{font.tracking.wide}",
+      "transform": "uppercase"
+    },
+    "other-button-text-small": {
+      "family": "{font.family.sans}", "weight": "{font.weight.bold}",
+      "size": "{font.size.14}", "line": "{font.line.16}", "tracking": "{font.tracking.wider}",
+      "transform": "uppercase"
+    },
+    "other-navigation": {
+      "family": "{font.family.sans}", "weight": "{font.weight.medium}",
+      "size": "{font.size.14}", "line": "{font.line.16}", "tracking": "0em",
+      "transform": "none"
+    },
+    "other-navigation-small": {
+      "family": "{font.family.sans}", "weight": "{font.weight.medium}",
+      "size": "{font.size.12}", "line": "{font.line.16}", "tracking": "0em",
+      "transform": "none"
+    }
+  }
+}

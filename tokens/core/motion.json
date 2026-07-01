@@ -1,0 +1,12 @@
+{
+  "duration": {
+    "$type": "duration",
+    "fast": { "$value": "120ms" },
+    "base": { "$value": "180ms" },
+    "slow": { "$value": "240ms" }
+  },
+  "easing": {
+    "standard": { "$value": "cubic-bezier(0.2, 0, 0, 1)" },
+    "emphasized": { "$value": "cubic-bezier(0.3, 0, 0, 1)" }
+  }
+}

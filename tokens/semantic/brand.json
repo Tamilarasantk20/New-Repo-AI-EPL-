@@ -1,0 +1,12 @@
+{
+  "$description": "EPL brand-specific semantic roles (emitted with --epl- prefix). The near-black brand ink is used directly on tags, banners, and card borders as a deliberate brand moment.",
+  "brand": {
+    "ink":    { "$value": "{color.ink.900}" },
+    "on-ink": { "$value": "{color.white}" },
+    "canvas": { "$value": "{color.neutral.canvas}" }
+  },
+  "placeholder": {
+    "gradient": { "$value": "linear-gradient(135deg, {color.warm.sand} 0%, {color.warm.clay} 100%)" },
+    "hatch":    { "$value": "repeating-linear-gradient(45deg, rgba(0,0,0,0.10) 0px, rgba(0,0,0,0.10) 1px, transparent 1px, transparent 8px)" }
+  }
+}

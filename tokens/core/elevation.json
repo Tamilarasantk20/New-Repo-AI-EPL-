@@ -1,0 +1,8 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "tag":   { "$value": "0px 2px 1.5px rgba(0,0,0,0.10)" },
+    "frame": { "$value": "0px 8px 40px rgba(0,0,0,0.18)" },
+    "none":  { "$value": "none" }
+  }
+}

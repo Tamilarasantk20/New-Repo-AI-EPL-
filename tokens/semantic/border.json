@@ -1,0 +1,9 @@
+{
+  "border": {
+    "card":    { "$value": "{border.width.hairline} {border.style.solid} {color.ink.900}" },
+    "subtle":  { "$value": "{border.width.hairline} {border.style.solid} {color.alpha.ink-12}" },
+    "divider": { "$value": "{border.width.hairline} {border.style.solid} {color.alpha.ink-20}" },
+    "tab-active": { "$value": "{border.width.accent} {border.style.solid} {color.ink.900}" },
+    "selection":  { "$value": "{border.width.thick} {border.style.dashed} {color.ink.900}" }
+  }
+}

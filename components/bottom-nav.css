@@ -1,0 +1,19 @@
+/* Bottom navigation — 3 items, dot indicator on active. */
+.epl-bottomnav { display: flex; align-items: center; border-top: var(--epl-bottomnav-border); }
+.epl-bottomnav__item {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--epl-bottomnav-gap);
+  padding: var(--epl-bottomnav-pad-y) 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.epl-bottomnav__label { color: var(--foreground); }       /* pair with .other-tags-small */
+.epl-bottomnav__item[aria-current="false"] .epl-bottomnav__label { opacity: var(--epl-bottomnav-inactive-opacity); }
+.epl-bottomnav__item[aria-current="false"] svg { opacity: var(--epl-bottomnav-inactive-opacity); }
+.epl-bottomnav__item svg { stroke: var(--foreground); }
+.epl-bottomnav__dot { width: var(--epl-bottomnav-dot-size); height: var(--epl-bottomnav-dot-size); border-radius: var(--epl-radius-round); background: var(--foreground); }
+.epl-bottomnav__item[aria-current="false"] .epl-bottomnav__dot { visibility: hidden; }

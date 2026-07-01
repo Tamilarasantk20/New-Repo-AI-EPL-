@@ -1,0 +1,19 @@
+/* Tab bar — Offers / Rewards. */
+.epl-tabs { display: flex; border-bottom: var(--epl-tab-bar-border); }
+.epl-tab {
+  flex: 1 1 0;
+  position: relative;
+  padding: var(--epl-tab-pad-y) 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.epl-tab__label { color: var(--foreground); }              /* pair with .other-button-text-small */
+.epl-tab[aria-selected="false"] .epl-tab__label { opacity: var(--epl-tab-inactive-opacity); }
+.epl-tab__underline { display: none; }
+.epl-tab[aria-selected="true"] .epl-tab__underline {
+  display: block;
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  border-bottom: var(--epl-tab-active-underline);
+}

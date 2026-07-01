@@ -1,0 +1,13 @@
+/* Primary button — sharp corners, full-width in mobile contexts. */
+.epl-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: var(--epl-button-primary-pad-y) var(--epl-button-primary-pad-x);
+  background: var(--epl-button-primary-bg);
+  color: var(--epl-button-primary-text);
+  border: 0;
+  border-radius: var(--epl-button-primary-radius);
+  cursor: pointer;
+}

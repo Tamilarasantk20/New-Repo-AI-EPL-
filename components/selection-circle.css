@@ -1,0 +1,17 @@
+/* Dashed selection circle — add-to-wallet affordance. */
+.epl-select {
+  width: var(--epl-selection-size);
+  height: var(--epl-selection-size);
+  border-radius: var(--epl-radius-round);
+  border: var(--epl-selection-border);
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  transition: background-color var(--epl-duration-base, 180ms) var(--epl-easing-standard, ease);
+}
+.epl-select[aria-checked="true"] { background: var(--epl-selection-fill); }
+.epl-select__check { display: none; }
+.epl-select[aria-checked="true"] .epl-select__check { display: block; }
+.epl-select__check path { stroke: var(--epl-selection-check); }

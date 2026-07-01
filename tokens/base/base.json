@@ -1,0 +1,92 @@
+{
+  "$description": "Component-role tokens. Components read ONLY these (and the shadcn color contract). Re-theme the whole system by editing core/semantic and rebuilding.",
+
+  "page": {
+    "canvas":       { "$value": "{brand.canvas}" },
+    "pad-x":        { "$value": "{space.16}" },
+    "pad-y":        { "$value": "{space.32}" },
+    "max-width":    { "$value": "375px" },
+    "section-gap":  { "$value": "{space.24}" },
+    "stack-gap":    { "$value": "{space.10}" }
+  },
+
+  "tag": {
+    "bg":     { "$value": "{brand.ink}" },
+    "text":   { "$value": "{brand.on-ink}" },
+    "radius": { "$value": "{radius.pill}" },
+    "pad-x":  { "$value": "{space.4}" },
+    "pad-y":  { "$value": "{space.2}" },
+    "gap":    { "$value": "{space.4}" },
+    "shadow": { "$value": "{elevation.tag}" }
+  },
+
+  "card": {
+    "bg":          { "$value": "{background}" },
+    "border":      { "$value": "{border.card}" },
+    "radius":      { "$value": "{radius.card}" },
+    "pad":         { "$value": "{space.10}" },
+    "gap":         { "$value": "{space.10}" },
+    "content-gap": { "$value": "{space.6}" },
+    "img-size":    { "$value": "64px" },
+    "img-radius":  { "$value": "{radius.thumb}" },
+    "shadow":      { "$value": "{elevation.card}" }
+  },
+
+  "selection": {
+    "size":   { "$value": "20px" },
+    "border": { "$value": "{border.selection}" },
+    "fill":   { "$value": "{brand.ink}" },
+    "check":  { "$value": "{brand.on-ink}" }
+  },
+
+  "button": {
+    "primary": {
+      "bg":     { "$value": "{brand.ink}" },
+      "text":   { "$value": "{brand.on-ink}" },
+      "radius": { "$value": "{radius.card}" },
+      "pad-x":  { "$value": "{space.16}" },
+      "pad-y":  { "$value": "{space.10}" }
+    }
+  },
+
+  "tab": {
+    "pad-y":            { "$value": "{space.12}" },
+    "active-underline": { "$value": "{border.tab-active}" },
+    "inactive-opacity": { "$value": "{opacity.40}" },
+    "bar-border":       { "$value": "{border.card}" }
+  },
+
+  "banner": {
+    "bg":            { "$value": "{brand.ink}" },
+    "text":          { "$value": "{brand.on-ink}" },
+    "radius":        { "$value": "{radius.sheet}" },
+    "pad-x":         { "$value": "{space.14}" },
+    "pad-y":         { "$value": "{space.10}" },
+    "label-opacity": { "$value": "{opacity.60}" },
+    "value-opacity": { "$value": "{opacity.90}" }
+  },
+
+  "header": {
+    "pad-x":  { "$value": "{space.16}" },
+    "pad-y":  { "$value": "{space.14}" },
+    "border": { "$value": "{border.subtle}" }
+  },
+
+  "bottomnav": {
+    "border":           { "$value": "{border.subtle}" },
+    "pad-y":            { "$value": "{space.10}" },
+    "gap":              { "$value": "{space.4}" },
+    "inactive-opacity": { "$value": "{opacity.35}" },
+    "dot-size":         { "$value": "{space.4}" }
+  },
+
+  "divider": {
+    "line":         { "$value": "{color.alpha.ink-20}" },
+    "label-opacity":{ "$value": "{opacity.50}" },
+    "gap":          { "$value": "{space.10}" }
+  },
+
+  "meta": {
+    "opacity": { "$value": "{opacity.70}" }
+  }
+}

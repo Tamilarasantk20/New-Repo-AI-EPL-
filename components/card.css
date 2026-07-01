@@ -1,0 +1,49 @@
+/* Deal / Reward Card — sharp-cornered, border-defined, shadow-free. */
+.epl-card {
+  display: flex;
+  align-items: stretch;
+  gap: var(--epl-card-gap);
+  width: 100%;
+  padding: var(--epl-card-pad);
+  background: var(--epl-card-bg);
+  border: var(--epl-card-border);
+  border-radius: var(--epl-card-radius);
+  box-shadow: var(--epl-card-shadow);
+}
+.epl-card__media {
+  flex: 0 0 auto;
+  width: var(--epl-card-img-size);
+  height: var(--epl-card-img-size);
+  border-radius: var(--epl-card-img-radius);
+  background-image: var(--epl-placeholder-hatch), var(--epl-placeholder-gradient);
+}
+.epl-card__body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--epl-card-content-gap);
+  padding-top: 1px;
+}
+.epl-card__title { color: var(--foreground); }             /* pair with .mobile-h5 */
+.epl-card__meta {                                          /* pair with .mobile-p1-regular */
+  color: var(--foreground);
+  opacity: var(--epl-meta-opacity);
+}
+.epl-card__rail {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding-left: var(--epl-tag-pad-x);
+}
+.epl-card__rail-spacer { height: 12px; }                   /* keeps rail height when no expiry */
+.epl-card__link {                                          /* pair with .other-navigation-small */
+  color: var(--foreground);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}

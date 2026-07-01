@@ -1,0 +1,15 @@
+/* Tag / Badge — offer & reward labels. bg is always brand ink (a deliberate brand moment). */
+.epl-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--epl-tag-gap);
+  padding: var(--epl-tag-pad-y) var(--epl-tag-pad-x);
+  border-radius: var(--epl-tag-radius);
+  background: var(--epl-tag-bg);
+  box-shadow: var(--epl-tag-shadow);
+}
+.epl-tag__label { /* pair with .other-tags-small in markup */
+  color: var(--epl-tag-text);
+}
+.epl-tag__icon { width: 12px; height: 12px; display: block; }
+.epl-tag__icon path { fill: var(--epl-tag-text); }

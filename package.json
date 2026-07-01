@@ -1,0 +1,19 @@
+{
+  "name": "@make-kits/epl-ui-internal-brand-refresh-3-31-25",
+  "version": "0.1.0",
+  "description": "EPL | UI Internal (Brand Refresh 3.31.25) — a headless design system generated from Base-BNTS-DS.",
+  "type": "module",
+  "main": "build/style.css",
+  "files": ["build", "components", "tokens", "scripts"],
+  "exports": {
+    "./style.css": "./build/style.css",
+    "./tokens.json": "./build/json/tokens.json",
+    "./components/*": "./components/*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["design-system", "design-tokens", "epl", "headless", "css-variables"],
+  "license": "UNLICENSED"
+}

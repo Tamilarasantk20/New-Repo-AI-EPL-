@@ -1,0 +1,11 @@
+/* App header — mobile shell top bar. */
+.epl-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--epl-header-pad-y) var(--epl-header-pad-x);
+  border-bottom: var(--epl-header-border);
+}
+.epl-header__slot { width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; }
+.epl-header__slot svg { stroke: var(--foreground); }
+.epl-header__title { color: var(--foreground); }          /* pair with .mobile-h5 */

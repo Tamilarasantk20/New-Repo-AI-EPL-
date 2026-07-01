@@ -1,0 +1,7 @@
+/* Section divider label. */
+.epl-divider { display: flex; align-items: center; gap: var(--epl-divider-gap); }
+.epl-divider__line { flex: 1 1 0; height: 1px; background: var(--epl-divider-line); }
+.epl-divider__label {                                      /* pair with .other-tags */
+  color: var(--foreground);
+  opacity: var(--epl-divider-label-opacity);
+}

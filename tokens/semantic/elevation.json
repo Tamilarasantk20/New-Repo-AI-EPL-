@@ -1,0 +1,7 @@
+{
+  "elevation": {
+    "tag":   { "$value": "{shadow.tag}" },
+    "frame": { "$value": "{shadow.frame}" },
+    "card":  { "$value": "{shadow.none}" }
+  }
+}

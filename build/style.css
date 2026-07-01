@@ -1,0 +1,5 @@
+/* EPL Design System — single import entry. */
+@import "./css/core.css";
+@import "./css/semantic.css";
+@import "./css/base.css";
+@import "./css/type.css";

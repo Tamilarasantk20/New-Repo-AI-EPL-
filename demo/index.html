@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPL Design System — Demo</title>
+  <!-- Tokens (single entry) -->
+  <link rel="stylesheet" href="../build/style.css" />
+  <!-- Headless components -->
+  <link rel="stylesheet" href="../components/_globals.css" />
+  <link rel="stylesheet" href="../components/tag.css" />
+  <link rel="stylesheet" href="../components/card.css" />
+  <link rel="stylesheet" href="../components/selection-circle.css" />
+  <link rel="stylesheet" href="../components/tab-bar.css" />
+  <link rel="stylesheet" href="../components/divider.css" />
+  <link rel="stylesheet" href="../components/points-banner.css" />
+  <link rel="stylesheet" href="../components/app-header.css" />
+  <link rel="stylesheet" href="../components/bottom-nav.css" />
+  <link rel="stylesheet" href="../components/button.css" />
+  <style> body { margin: 0; } </style>
+</head>
+<body>
+  <div class="epl-canvas">
+    <div class="epl-container">
+
+      <!-- App header -->
+      <header class="epl-header">
+        <button class="epl-header__slot" aria-label="Back">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <h1 class="epl-header__title mobile-h5">Deals &amp; Rewards</h1>
+        <button class="epl-header__slot" aria-label="Info">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        </button>
+      </header>
+
+      <!-- Tab bar -->
+      <div class="epl-tabs">
+        <button class="epl-tab" aria-selected="true">
+          <span class="epl-tab__label other-button-text-small">Offers</span>
+          <span class="epl-tab__underline"></span>
+        </button>
+        <button class="epl-tab" aria-selected="false">
+          <span class="epl-tab__label other-button-text-small">Rewards</span>
+          <span class="epl-tab__underline"></span>
+        </button>
+      </div>
+
+      <main class="epl-body">
+
+        <!-- Points banner -->
+        <section class="epl-section">
+          <div class="epl-banner">
+            <div class="epl-banner__group">
+              <span class="epl-banner__label other-tags-small">Available Points</span>
+              <span class="epl-banner__value mobile-h4">4,250 pts</span>
+            </div>
+            <div class="epl-banner__group epl-banner__group--end">
+              <span class="epl-banner__label other-tags-small">Expires</span>
+              <span class="epl-banner__value mobile-h6-regular">Dec 31, 2025</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Offers -->
+        <section class="epl-section">
+          <!-- Free item card (checked) -->
+          <article class="epl-card">
+            <div class="epl-card__media"></div>
+            <div class="epl-card__body">
+              <span class="epl-tag">
+                <span class="epl-tag__label other-tags-small">Free Item</span>
+              </span>
+              <p class="epl-card__title mobile-h5">Free medium fries with any purchase</p>
+              <p class="epl-card__meta mobile-p1-regular">Expires 06/25</p>
+            </div>
+            <div class="epl-card__rail">
+              <button class="epl-select" aria-checked="true" aria-label="Add to wallet">
+                <svg class="epl-select__check" width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4L3.5 6.5L9 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="epl-card__link other-navigation-small">View details</button>
+            </div>
+          </article>
+
+          <!-- BOGO card -->
+          <article class="epl-card">
+            <div class="epl-card__media" style="--epl-placeholder-gradient: linear-gradient(135deg,#cbb6a0,#b6a288)"></div>
+            <div class="epl-card__body">
+              <span class="epl-tag">
+                <span class="epl-tag__label other-tags-small">BOGO</span>
+              </span>
+              <p class="epl-card__title mobile-h5">Buy one coffee, get one free</p>
+              <p class="epl-card__meta mobile-p1-regular">Expires 07/10</p>
+            </div>
+            <div class="epl-card__rail">
+              <button class="epl-select" aria-checked="false" aria-label="Add to wallet">
+                <svg class="epl-select__check" width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4L3.5 6.5L9 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="epl-card__link other-navigation-small">View details</button>
+            </div>
+          </article>
+
+          <!-- Offer w/ clock icon -->
+          <article class="epl-card">
+            <div class="epl-card__media" style="--epl-placeholder-gradient: linear-gradient(135deg,#d8ccbc,#c4b8a8)"></div>
+            <div class="epl-card__body">
+              <span class="epl-tag">
+                <svg class="epl-tag__icon" viewBox="0 0 9 9" fill="none"><circle cx="4.5" cy="4.5" r="3.7" stroke="#fff" stroke-width="0.9"/><path d="M4.5 2.4V4.5L6 5.6" stroke="#fff" stroke-width="0.9" stroke-linecap="round"/></svg>
+                <span class="epl-tag__label other-tags-small">Offer</span>
+              </span>
+              <p class="epl-card__title mobile-h5">20% off orders over $25 this weekend</p>
+              <p class="epl-card__meta mobile-p1-regular">Expires 06/30</p>
+            </div>
+            <div class="epl-card__rail">
+              <button class="epl-select" aria-checked="false" aria-label="Add to wallet">
+                <svg class="epl-select__check" width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4L3.5 6.5L9 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="epl-card__link other-navigation-small">View details</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- Rewards section w/ divider -->
+        <section class="epl-section">
+          <div class="epl-divider">
+            <div class="epl-divider__line"></div>
+            <span class="epl-divider__label other-tags">Redeemable</span>
+            <div class="epl-divider__line"></div>
+          </div>
+
+          <!-- Reward card (flame icon + pts, no expiry -> spacer) -->
+          <article class="epl-card">
+            <div class="epl-card__media" style="--epl-placeholder-gradient: linear-gradient(135deg,#d2c4b2,#bdb09e)"></div>
+            <div class="epl-card__body">
+              <span class="epl-tag">
+                <svg class="epl-tag__icon" viewBox="0 0 8 11" fill="none"><path d="M4 0.5C4 3 6.5 3.5 6.5 6.5A2.5 2.5 0 0 1 1.5 6.5C1.5 5 2.5 4.5 2.5 3.5C2.5 5 4 5 4 6" stroke="#fff" stroke-width="0.8" stroke-linejoin="round"/></svg>
+                <span class="epl-tag__label other-tags-small">Reward 500 pts</span>
+              </span>
+              <p class="epl-card__title mobile-h5">Free specialty drink of your choice</p>
+              <div class="epl-card__rail-spacer"></div>
+            </div>
+            <div class="epl-card__rail">
+              <button class="epl-select" aria-checked="false" aria-label="Add to wallet">
+                <svg class="epl-select__check" width="10" height="8" viewBox="0 0 10 8" fill="none"><path d="M1 4L3.5 6.5L9 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="epl-card__link other-navigation-small">View details</button>
+            </div>
+          </article>
+
+          <button class="epl-button other-button-text">Redeem Points</button>
+        </section>
+
+      </main>
+
+      <!-- Bottom nav -->
+      <nav class="epl-bottomnav">
+        <button class="epl-bottomnav__item" aria-current="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg>
+          <span class="epl-bottomnav__label other-tags-small">Home</span>
+          <span class="epl-bottomnav__dot"></span>
+        </button>
+        <button class="epl-bottomnav__item" aria-current="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v4H4zM4 9v10h16V9"/></svg>
+          <span class="epl-bottomnav__label other-tags-small">Deals</span>
+          <span class="epl-bottomnav__dot"></span>
+        </button>
+        <button class="epl-bottomnav__item" aria-current="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <span class="epl-bottomnav__label other-tags-small">Account</span>
+          <span class="epl-bottomnav__dot"></span>
+        </button>
+      </nav>
+
+    </div>
+  </div>
+</body>
+</html>

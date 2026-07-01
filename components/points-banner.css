@@ -1,0 +1,13 @@
+/* Points banner — dark, full-width loyalty summary. */
+.epl-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--epl-banner-pad-y) var(--epl-banner-pad-x);
+  border-radius: var(--epl-banner-radius);
+  background: var(--epl-banner-bg);
+}
+.epl-banner__group { display: flex; flex-direction: column; gap: 2px; }
+.epl-banner__group--end { align-items: flex-end; }
+.epl-banner__label { color: var(--epl-banner-text); opacity: var(--epl-banner-label-opacity); }
+.epl-banner__value { color: var(--epl-banner-text); opacity: var(--epl-banner-value-opacity); }

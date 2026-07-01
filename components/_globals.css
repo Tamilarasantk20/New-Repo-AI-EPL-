@@ -1,0 +1,19 @@
+/* Page shell helpers (page-level, consumed by the mobile canvas). */
+.epl-canvas {
+  min-height: 100vh;
+  background: var(--epl-page-canvas);
+  display: flex;
+  justify-content: center;
+  padding: var(--epl-page-pad-y) var(--epl-page-pad-x);
+}
+.epl-container {
+  width: 100%;
+  max-width: var(--epl-page-max-width);
+  background: var(--background);
+  box-shadow: var(--epl-elevation-frame);
+  display: flex;
+  flex-direction: column;
+}
+.epl-stack { display: flex; flex-direction: column; gap: var(--epl-page-stack-gap); }
+.epl-section { display: flex; flex-direction: column; gap: var(--epl-page-stack-gap); padding: 0 var(--epl-page-pad-x); }
+.epl-body { display: flex; flex-direction: column; gap: var(--epl-page-section-gap); padding: var(--epl-page-section-gap) 0; }
